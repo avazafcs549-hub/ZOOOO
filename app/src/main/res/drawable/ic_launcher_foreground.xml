@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 外金盾环 -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,18 C73.88,18 90,34.12 90,54 C90,73.88 73.88,90 54,90 C34.12,90 18,73.88 18,54 C18,34.12 34.12,18 54,18 Z" />
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M54,24 C70.57,24 84,37.43 84,54 C84,70.57 70.57,84 54,84 C37.43,84 24,70.57 24,54 C24,37.43 37.43,24 54,24 Z" />
+    <!-- 炽焰核心徽章 -->
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M54,31 C61,40 70,47 68,59 C66.5,68.5 60.5,75 54,75 C47.5,75 41.5,68.5 40,59 C38,47 47,40 54,31 Z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M54,43 C58,49 62.5,53.5 61.5,60.5 C60.5,66.5 57.5,70.5 54,70.5 C50.5,70.5 47.5,66.5 46.5,60.5 C45.5,53.5 50,49 54,43 Z" />
+</vector>
