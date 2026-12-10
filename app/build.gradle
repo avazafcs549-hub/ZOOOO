@@ -72,12 +72,10 @@ jobs:
           gradle-version: '8.7'
 
       - name: Assemble Android APK
-        working-directory: android-apk
         run: gradle assembleDebug --no-daemon
 
       - name: Rename APK output
-        working-directory: android-apk
-        run: |
+               run: |
           mkdir -p dist-apk
           cp app/build/outputs/apk/debug/app-debug.apk "dist-apk/动物园大乱斗-手机横屏联机版.apk"
           ls -lh dist-apk/
